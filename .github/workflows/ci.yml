@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lint
+        # Baseline template check. Swap in the stack command, for example:
+        # Laravel: composer lint
+        # NestJS or frontend: npm run lint
+        # Python: ruff check .
+        run: python3 scripts/check_template.py lint
+
+  typecheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Typecheck
+        # Baseline template check. Swap in the stack command, for example:
+        # Laravel: vendor/bin/phpstan analyse
+        # NestJS or frontend: npx tsc --noEmit
+        # Python: mypy .
+        run: python3 scripts/check_template.py typecheck
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test
+        # Baseline template check. Swap in the stack command, for example:
+        # Laravel: php artisan test
+        # NestJS or frontend: npm test
+        # Python: python3 -m unittest discover -s tests -v
+        run: python3 scripts/check_template.py test
