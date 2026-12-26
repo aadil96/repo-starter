@@ -1,13 +1,13 @@
 # repo-starter
 
-Minimal AI-coding workflow starter for new Teigma Labs repositories. It gives coding agents a lean map of the repo, and keeps decisions, policies, and known issues in separate files.
+Minimal AI-coding workflow starter for new repositories. It gives coding agents a lean map of the repo, and keeps decisions, policies, and known issues in separate files.
 
 ## Use this template
 
 On GitHub, choose **Use this template**. Or:
 
 ```bash
-gh repo create <owner>/<repo> --template teigmalabs/repo-starter --private
+gh repo create <owner>/<repo> --template aadil96/repo-starter --private
 ```
 
 ## Customize

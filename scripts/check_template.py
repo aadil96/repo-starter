@@ -27,7 +27,7 @@ REQUIRED_FILES = (
 )
 
 LINK_RE = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
-SECRET_RE = re.compile(r"secrets\.|ghp_|github_pat_|FACTORY_GH_TOKEN|TEIGMA_GH_TOKEN")
+SECRET_RE = re.compile(r"secrets\.|ghp_|github_pat_|gho_|ghs_")
 
 
 def fail(errors: list[str]) -> int:
